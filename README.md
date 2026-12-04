@@ -15,5 +15,6 @@
 • GitHub Copilot — ИИ-помощник для написания, проверки и анализа кода.
 • GitHub Pages — бесплатный хостинг статических сайтов прямо из репозитория.
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](#)(https://t.me/korenpidaras)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/korenpidaras)
+
 [![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)]

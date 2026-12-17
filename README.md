@@ -1,4 +1,4 @@
-## NIhiy razrabothik v klode master vaibkoda
+## NIShiy razrabothik v klode master vaibkoda
 
 ## Ya korenpi
 
